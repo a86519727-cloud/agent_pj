@@ -1,0 +1,2 @@
+검증 방식: offline 모드, 스크립트가 stdin으로 유선도 끊겨요 / reject 입력
+결과: clarification 후 line_support, draft_rejected 확인. 실제 사람 승인 시험 또는 실제 API 실행 아님.

@@ -1,0 +1,2 @@
+{"event": "start", "mode": "real_api", "message": "C1001 인터넷이 계속 끊겨요. 이전 점검을 확인하고 다음 절차를 알려 주세요."}
+{"event": "mcp_connected", "tools": ["get_case_history", "get_service_status"]}

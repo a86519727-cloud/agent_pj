@@ -1,0 +1,18 @@
+{
+  "test_os": "Linux",
+  "test_python": "3.12.16",
+  "user_reported_python": "3.12.10",
+  "user_reported_os": "Windows 10.0.26300.10251",
+  "core_packages": {
+    "langchain": "1.5.0",
+    "langchain-core": "1.8.1",
+    "langgraph": "1.2.22",
+    "fastmcp": "4.2.4",
+    "langchain-google-genai": "4.5.0"
+  },
+  "structural_checks_passed": 17,
+  "structural_checks_total": 17,
+  "env_embedding_setting_regression": "passed; API constructor replaced by local test double",
+  "live_gemini_tested": false,
+  "windows_execution_tested": false
+}

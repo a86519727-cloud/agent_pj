@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "langchain": "1.5.0",
+    "langchain-core": "1.8.1",
+    "langgraph": "1.2.22",
+    "fastmcp": "4.2.4",
+    "langchain-google-genai": "4.5.0"
+  },
+  "system": "Linux; Windows live API not tested"
+}
